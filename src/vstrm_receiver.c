@@ -872,7 +872,7 @@ static void vstrm_receiver_init_source(struct vstrm_receiver *self,
 	memset(&cfg, 0, sizeof(cfg));
 	cfg.clk_rate = VSTRM_RTP_H264_CLK_RATE;
 	/* TODO: make the delay configurable */
-	cfg.delay = 30000;
+	cfg.delay = 5000;
 	res = rtp_jitter_new(&cfg, &jitter_cbs, self, &self->source.rtp_jitter);
 	if (res < 0)
 		ULOG_ERRNO("rtp_jitter_new", -res);
